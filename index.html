@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NyayaChain Prototype</title>
+</head>
+<body style="font-family: Arial; padding: 30px;">
+
+<h1>NyayaChain</h1>
+<p>Impact-Based Disaster Relief Prototype</p>
+
+<h3>Select Impact Level:</h3>
+
+<select id="impact">
+  <option>Low</option>
+  <option>Medium</option>
+  <option>High</option>
+</select>
+
+<button onclick="showFunds()">Check Funds</button>
+
+<p id="result"></p>
+
+<script>
+function showFunds() {
+  const impact = document.getElementById("impact").value;
+  let amount = impact === "Low" ? 1000 : impact === "Medium" ? 3000 : 5000;
+  document.getElementById("result").innerText =
+    "Relief Funds Allocated: ₹" + amount;
+}
+</script>
+
+</body>
+</html>
